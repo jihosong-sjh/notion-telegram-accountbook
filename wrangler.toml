@@ -1,0 +1,11 @@
+name = "notion-telegram-accountbook"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+# 아래 값들은 배포 후 Cloudflare 대시보드에서 설정하거나
+# wrangler secret put 명령어로 설정하세요
+# TELEGRAM_BOT_TOKEN = "your-telegram-bot-token"
+# NOTION_API_KEY = "your-notion-api-key"
+# NOTION_DATABASE_ID = "your-notion-database-id"
+# TELEGRAM_CHAT_ID = "your-telegram-chat-id"
